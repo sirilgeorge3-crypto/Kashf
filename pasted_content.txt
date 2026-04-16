@@ -1,0 +1,164 @@
+Build me a fully functional Streamlit web application called "Kashf" (ﻛﺸﻒ — Discovery) — an AI
+powered talent sourcing and screening tool custom-built for mal.ai, the first AI-native Islamic
+digital financial platform based in Abu Dhabi.
+The app should follow mal.ai's own product philosophy: "ask → act → done" — minimal clicks,
+maximum output, everything flows automatically.
+Context About mal.ai (Embed This Deeply as Core System
+Knowledge)
+mal.ai is an early-stage, high-growth Islamic fintech startup headquartered at Sky Tower, Al Reem
+Island, Abu Dhabi. Founded by Abdullah, who raised $230M in seed funding to build ethical, Shariah
+compliant financial products for 2 billion underserved Muslims globally. The company is AI-native —
+meaning AI is not a feature but the foundational architecture.
+Core hiring philosophy (directly from the CEO's own words in a podcast):
+"Can you solve this problem? We are in the age of prototyping. Can you deploy a prototype of
+your solution? It's binary. You either can or cannot."
+He explicitly does NOT value MBAs, prestigious logos on CVs, or years of experience — he values
+problem-solving ability, ownership mentality, willingness to "roll up sleeves," and ethical
+grounding
+He describes three talent problems: "people who don't know what they're doing, people who
+think they know what they're doing and don't, and people who know what they're doing and
+don't know where they want to do it"
+He wants builders who are tied to the problem statement, not mercenaries chasing logos or
+corporate comfort
+Culture: accountability, ownership, anti-bureaucratic, anti-corporate-HR-fluff, intense work ethic,
+contentment over materialism, ethics that cannot be outsourced or faked
+On HR specifically: he believes "HR people managed to screw it up big time" by hiding behind
+the word "culture" as a shield — he wants real accountability, real ownership, real output
+On talent: he wants people who can prototype, not just present PPTs. People who are tied to the
+problem. People who struggle and sacrifice for meaningful work, not people chasing logos and
+salaries
+Company values: Act with integrity (honesty, empathy, respect), Empower the Many (serve the 99%
+not the 1%), People-first ("every voice matters", "100% respect"), Islamic finance = ethical finance,
+reject vanity/consumerism/fake credentialism, "productize ethics"
+Currently hiring across: Product, Engineering, Lending (Islamic product structuring — Murabaha,
+Ijara, Musharakah), Design (conversational UI), HR Operations. Careers page: careers.mal.ai
+App Structure — Only 2 Tabs, Maximum Automation
+The entire philosophy is: paste one input → get everything automatically. No switching tabs for each
+step. One action triggers the full pipeline.
+Tab 1: 
+�
+�
+ "Source & Reach" — Full Hiring Pipeline in One Click
+Single input: User either selects from mal.ai's pre-loaded active roles (Senior Backend Engineer,
+Product Designer, Lending Product Manager, HR Operations Lead) OR pastes any custom job
+description.
+One click on "Launch Kashf 
+�
+�
+" and the AI automatically generates ALL of the following in one
+scrollable output, organized with clear section headers and dividers:
+Section 1 — Ideal Candidate DNA
+Must-have skills (top 5) and nice-to-have skills (top 5)
+Ideal background profile — calibrated to Abdullah's hiring philosophy (emphasize problem
+solvers and builders over credential-collectors)
+Islamic finance knowledge requirements specific to the role
+Culture fit markers for mal.ai (what signals say "this person is a builder" vs "this person is a
+corporate tourist")
+Red flags to immediately reject (based on CEO's stated frustrations: indecisiveness, logo-chasers,
+people who need 9 months to decide, people who think a good CV equals competence)
+Section 2 — Ready-to-Use Search Strings
+3 LinkedIn Boolean search strings (broad → medium → narrow), copy-paste ready
+1 GitHub/StackOverflow search string (if technical role)
+1 Bayt/Naukrigulf/GulfTalent search string
+Specific communities to mine: Islamic finance forums, GCC fintech Slack/Discord groups, relevant
+conferences (Global Islamic Finance Forum, Dubai Fintech Summit etc.)
+Section 3 — AI-Generated Candidate Personas (10 realistic profiles)
+Each with: fictional name, current company/role, key skills, years of experience, Islamic finance
+exposure, one unique angle, "Builder Score" (1-10 based on Abdullah's philosophy), why they'd
+fit mal.ai, best approach angle
+Mix of sources: competing fintechs (Tabby, Tamara, Careem), traditional Islamic banks (ADIB, DIB,
+KFH, Al Rajhi), global tech (Stripe, Meta, Revolut), and 2-3 unconventional backgrounds (proving
+anti-credentialism — e.g., a self-taught developer from Pakistan who built a Shariah-compliant
+micro-lending prototype)
+Section 4 — Outreach Templates (Ready to Copy-Paste)
+3 personalized LinkedIn InMail templates — warm, mission-driven, anti-recruiter-spam tone,
+referencing mal.ai's $230M raise, "build for 2 billion people," early-team-outsized-impact, "ask →
+act → done" philosophy
+1 follow-up message (for no reply after 5 days)
+1 passive candidate nurture message (for someone not actively looking)
+All in mal.ai's voice: builder-to-builder, not recruiter-to-target. Abdullah would approve of the
+tone — direct, honest, no fluff, mission-first
+Section 5 — Screening Framework
+8 interview questions ranked by priority: 2 technical/skill, 2 problem-solving (give them a live
+problem to prototype, per Abdullah's approach), 2 Islamic finance awareness, 2 culture/values
+alignment
+For each question: what a GREAT answer sounds like, what a RED FLAG answer sounds like
+Salary benchmark range for Abu Dhabi (AED/month) with context on what competitors pay
+Section 6 — Job Description (Ready to Post)
+Complete mal.ai-branded JD for this role — mission-driven intro, responsibilities, requirements
+(problem-solving over credentials), what mal.ai offers, Emiratisation commitment, equal
+opportunity
+Every section has its own "
+📋
+ Copy" and "
+📥
+ Download" button.
+Tab 2: 
+�
+�
+ "Screen & Rank" — Paste Resumes, Get Instant Verdicts
+Input area: Paste one or more candidate resumes/LinkedIn profiles (separated by --- divider if
+multiple).
+Also select or paste the job description they're being evaluated against (pre-loaded roles available as
+dropdown).
+One click on "Screen Candidates 
+�
+�
+" and the AI automatically generates:
+If single candidate:
+Overall match score (/100)
+Strengths (with specific evidence from resume)
+Gaps and concerns
+Islamic finance readiness (High/Medium/Low/Unknown with evidence)
+"Builder Score" — would Abdullah hire this person? Based on: do they show ownership or just
+list responsibilities? Do they show impact or just tenure? Do they prototype or just present? Have
+they built from zero or only operated existing systems?
+Culture fit for mal.ai values (integrity, empathy, anti-vanity, mission-driven)
+Verdict: STRONG YES / YES / MAYBE / NO with clear reasoning
+5 personalized interview questions for THIS specific candidate
+Suggested outreach message if verdict is YES (personalized to their background)
+If multiple candidates (2-4):
+All of the above for each candidate, PLUS
+Side-by-side comparison table: Technical Fit, Islamic Finance Knowledge, Startup Readiness,
+Builder Score, Culture Fit, Overall Score (each /10)
+Final ranking with reasoning
+"Who to call first and why"
+Important screening calibration based on Abdullah's philosophy:
+A candidate from a no-name company who built something from scratch should score HIGHER
+on Builder Score than a candidate from Goldman Sachs who "managed a portfolio"
+A candidate who shows prototyping ability, side projects, or open-source contributions should be
+flagged positively
+A candidate whose entire resume is logos and titles with no evidence of building/impact should
+trigger a yellow flag
+Never discriminate on nationality, gender, age, or religion — only on skills, builder mentality, and
+mission alignment
+Design & Technical Specs
+Color scheme: Deep navy (#0f1328 / #1a1f36), gold accents (#c9a84c), white text, clean premium
+feel
+Font: Inter or similar clean sans-serif
+Branding: "Kashf 
+�
+�
+" with Arabic ﻛﺸﻒ subtitle, subtle Islamic geometric patterns as borders,
+crescent moon as app icon
+Sidebar: OpenAI API key input (with note: "Your key stays local — nothing stored"), brief "About
+Kashf" section, privacy notice, footer: "Built for mal.ai by [Your Name] | HR Operations Lead
+Candidate"
+Use GPT-4o-mini for cost efficiency
+Pre-load all 4 mal.ai roles as dropdown options so the demo works in one click with zero typing
+Every output section has copy + download buttons
+Include the full CEO podcast transcript (pasted below) in the system prompt so every AI
+response is deeply, specifically calibrated to mal.ai's actual culture, CEO's hiring philosophy, and
+company values — not generic HR output. The AI should feel like it KNOWS Abdullah and what
+he wants.
+Deployable on Streamlit Cloud (free) so a shareable link can be sent to the hiring manager
+The Test for Success
+A hiring manager at mal.ai should be able to:
+1. Open the app
+2. Select "Lending Product Manager" from the dropdown
+3. Click ONE button
+4. Within 30 seconds, have a complete sourcing strategy + 10 candidate personas + outreach
+messages + screening questions + a ready-to-post JD — ALL perfectly calibrated to mal.ai's
+mission, Abdullah's hiring philosophy, and Islamic finance context
+5. Then paste a real resume into Tab 2, click one button, and get an instant, nuanced, culture
+calibrated screening verdict

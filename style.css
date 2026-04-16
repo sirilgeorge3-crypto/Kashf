@@ -1,0 +1,217 @@
+/* Custom CSS for Kashf Streamlit App */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+:root {
+    --primary-color: #c9a84c; /* Gold accent */
+    --background-color: #0f1328; /* Deep navy */
+    --secondary-background-color: #1a1f36; /* Slightly lighter navy */
+    --text-color: #ffffff; /* White text */
+    --font-family: 'Inter', sans-serif;
+}
+
+body {
+    font-family: var(--font-family);
+    color: var(--text-color);
+    background-color: var(--background-color);
+}
+
+/* Main container styling */
+.stApp {
+    background-color: var(--background-color);
+    color: var(--text-color);
+    background-image:
+        radial-gradient(circle at 20px 20px, rgba(201, 168, 76, 0.08) 1px, transparent 1px),
+        radial-gradient(circle at 60px 60px, rgba(201, 168, 76, 0.05) 1px, transparent 1px),
+        linear-gradient(180deg, rgba(26, 31, 54, 0.35) 0%, rgba(15, 19, 40, 0.0) 40%);
+    background-size: 80px 80px, 120px 120px, 100% 100%;
+    background-attachment: fixed;
+}
+
+/* Header styling */
+h1, h2, h3, h4, h5, h6 {
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+.st-emotion-cache-10trblm.e1nzilvr1 {
+    color: var(--primary-color);
+}
+
+/* Sidebar styling */
+.st-emotion-cache-vk329t.eczf16z1 {
+    background-color: var(--secondary-background-color);
+    color: var(--text-color);
+}
+
+.sidebar-header h1 {
+    color: var(--primary-color);
+    font-size: 2.5em;
+    margin-bottom: 0;
+}
+
+.sidebar-header .arabic-subtitle {
+    font-size: 0.6em;
+    vertical-align: middle;
+    margin-left: 5px;
+    color: var(--text-color);
+}
+
+.sidebar-header .tagline {
+    font-size: 1em;
+    color: var(--text-color);
+    margin-top: 0;
+    font-weight: 300;
+}
+
+.sidebar-section h3 {
+    color: var(--primary-color);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 5px;
+    margin-top: 20px;
+}
+
+.sidebar-footer {
+    font-size: 0.8em;
+    color: rgba(255, 255, 255, 0.7);
+    margin-top: 40px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 10px;
+}
+
+/* Main content styling */
+.st-emotion-cache-z5fcl4.ezrtsby0 {
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+
+.app-subtitle {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 1.2em;
+    margin-bottom: 30px;
+}
+
+.tab-description {
+    color: rgba(255, 255, 255, 0.8);
+    margin-bottom: 20px;
+}
+
+/* Buttons */
+.stButton>button {
+    background-color: var(--primary-color);
+    color: var(--background-color);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.stButton>button:hover {
+    background-color: #e0c26b; /* Lighter gold on hover */
+    color: var(--background-color);
+}
+
+.stButton>button:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px var(--primary-color);
+}
+
+/* Text inputs and text areas */
+.stTextInput>div>div>input,
+.stTextArea>div>div>textarea {
+    background-color: var(--secondary-background-color);
+    color: var(--text-color);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+}
+
+.stTextInput>div>div>input:focus,
+.stTextArea>div>div>textarea:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 1px var(--primary-color);
+}
+
+/* Selectbox */
+.stSelectbox>div>div>div {
+    background-color: var(--secondary-background-color);
+    color: var(--text-color);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+}
+
+.stSelectbox>div>div>div:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 1px var(--primary-color);
+}
+
+/* Tabs */
+.st-emotion-cache-1c7y2qn.e1g8pov61 {
+    background-color: var(--secondary-background-color);
+    border-radius: 5px;
+}
+
+.st-emotion-cache-1c7y2qn.e1g8pov61 button {
+    color: var(--text-color);
+}
+
+.st-emotion-cache-1c7y2qn.e1g8pov61 button[aria-selected="true"] {
+    background-color: var(--primary-color);
+    color: var(--background-color);
+    border-radius: 5px;
+}
+
+/* General text and markdown */
+.st-emotion-cache-1y4qm1j.e1nzilvr1 {
+    color: var(--text-color);
+}
+
+.st-emotion-cache-1v0mbdj.e1nzilvr1 {
+    color: var(--text-color);
+}
+
+/* Info, Success, Warning, Error messages */
+.stAlert {
+    border-radius: 5px;
+}
+
+.stAlert.info {
+    background-color: rgba(0, 123, 255, 0.2);
+    color: #007bff;
+}
+
+.stAlert.success {
+    background-color: rgba(40, 167, 69, 0.2);
+    color: #28a745;
+}
+
+.stAlert.warning {
+    background-color: rgba(255, 193, 7, 0.2);
+    color: #ffc107;
+}
+
+.stAlert.error {
+    background-color: rgba(220, 53, 69, 0.2);
+    color: #dc3545;
+}
+
+/* Horizontal rule for section dividers */
+hr {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Islamic geometric patterns (example - needs actual SVG/CSS implementation) */
+/* For a real implementation, you'd embed SVG patterns or use CSS gradients/masks */
+/* .stApp::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url('data:image/svg+xml;utf8,<svg ...>'); 
+    opacity: 0.05;
+    pointer-events: none;
+    z-index: -1;
+} */

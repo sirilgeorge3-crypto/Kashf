@@ -1,0 +1,16 @@
+[theme]
+primaryColor = "#c9a84c"
+backgroundColor = "#0f1328"
+secondaryBackgroundColor = "#1a1f36"
+textColor = "#ffffff"
+font = "sans serif"
+
+[client]
+showErrorDetails = true
+
+[logger]
+level = "info"
+
+[server]
+maxUploadSize = 200
+enableXsrfProtection = true

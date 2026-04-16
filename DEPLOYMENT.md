@@ -53,7 +53,7 @@ Recommended defaults:
    - Region: choose nearest to your users
    - Branch: main
    - Build Command: pip install -r requirements.txt
-   - Start Command: streamlit run app.py --server.address 0.0.0.0 --server.port $PORT --server.headless true
+   - Start Command: python run_streamlit.py
 5. In Environment Variables, add:
    - PYTHON_VERSION=3.11.9
    - GROQ_API_KEY=your_key
@@ -82,7 +82,7 @@ Recommended defaults:
 3. Select Deploy from GitHub repo.
 4. Choose this repository.
 5. Open the service settings and set Start Command:
-   - streamlit run app.py --server.address 0.0.0.0 --server.port $PORT --server.headless true
+   - python run_streamlit.py
 6. Add environment variables:
    - GROQ_API_KEY=your_key
    - GROQ_MODEL=llama-3.1-8b-instant
@@ -124,8 +124,9 @@ Recommended defaults:
 
 ### Streamlit fails to bind port
 
-1. Confirm start command includes --server.port $PORT.
-2. Confirm --server.address 0.0.0.0 is present.
+1. Confirm start command is python run_streamlit.py.
+2. Confirm run_streamlit.py is present in repo root.
+3. If needed, set PORT manually in host variables.
 
 ### Groq errors in production
 
